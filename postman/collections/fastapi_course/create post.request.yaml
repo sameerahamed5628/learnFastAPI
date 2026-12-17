@@ -1,0 +1,16 @@
+$kind: http-request
+description: ""
+url: http://127.0.0.1:8000/posts
+method: POST
+body:
+  type: json
+  content: "{\r
+
+    \    \"title\":\"top beaches in florida\",\r
+
+    \    \"content\":\"check out these beaches\",\r
+
+    \    \"rating\":4\r
+
+    }"
+order: 1000
